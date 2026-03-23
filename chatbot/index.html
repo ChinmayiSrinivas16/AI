@@ -1,0 +1,74 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+
+<title>Vehicle Support Assistant</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="chat-container">
+
+<h2>Vehicle Assistance Chatbot</h2>
+
+<div id="chatbox"></div>
+
+<div class="input-area">
+
+<input
+id="message"
+type="text"
+placeholder="Describe your vehicle problem..."
+/>
+
+<button onclick="sendMessage()">Send</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vehicle Support Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="chat-container">
+
+    <h2>🚗 Vehicle Support Assistant</h2>
+
+    <!-- 🔽 Dropdown -->
+    <select id="issueSelect" onchange="fillSample()">
+        <option value="">-- Select a common issue --</option>
+        <option>Engine overheating while driving uphill</option>
+        <option>Battery not charging</option>
+        <option>Brake warning light is on</option>
+        <option>Tire pressure warning</option>
+        <option>Car not starting</option>
+    </select>
+
+    <div id="chatbox"></div>
+
+    <div class="input-area">
+        <input id="message" type="text" placeholder="Describe your vehicle problem..." />
+        <button onclick="sendMessage()">Send</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
